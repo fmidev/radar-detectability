@@ -1187,7 +1187,7 @@ wheels = [
 
 [[package]]
 name = "rioxarray"
-version = "0.24.0"
+version = "0.25.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "affine" },
@@ -1196,9 +1196,9 @@ dependencies = [
     { name = "rasterio" },
     { name = "xarray" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/6a/54/b5d316ffc92347da8d9a208f8c37aebbb2adf87336eabee44516c540909e/rioxarray-0.24.0.tar.gz", hash = "sha256:b5ea51c4218e079c68e302f9cdb9ae4981a9ee6927f22d32a1abd9bb1eab929c", size = 61665, upload-time = "2026-10-29T15:49:39.427Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b6/a7/ac0a5b105fe75f161a9fdea79b0b1d714c32e8033ef28faf106d8f965d7c/rioxarray-0.25.1.tar.gz", hash = "sha256:0ad874171cd227f729b17be0ba8da3be52be7ed891ffc3883055d5b5259eb51a", size = 62889, upload-time = "2026-11-25T19:21:52.08Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/cb/63/3d03a0440d9ef1b5515e1e801a020c2730fbd33792851829624fffed6779/rioxarray-0.24.0-py3-none-any.whl", hash = "sha256:b11cece9e79d43db02c68fcb02093fac04743271d1c630a79ab3b89ba42605d3", size = 72402, upload-time = "2026-10-29T15:49:38.228Z" },
+    { url = "https://files.pythonhosted.org/packages/1a/65/4c7d4b49ae33439d94f8b7a2e88315a1ff54b590d287053aacb81fcae049/rioxarray-0.25.1-py3-none-any.whl", hash = "sha256:023d8619c73dcf301a72d382b102d25e5e74a352aa8d86daac6e3ab6538854c2", size = 73923, upload-time = "2026-11-25T19:21:50.872Z" },
 ]
 
 [[package]]
